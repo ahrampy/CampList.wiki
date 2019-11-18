@@ -36,8 +36,8 @@ BLMFriends is a web application built with MERN stack (MongoDB, Express.js, Reac
 
 * Amazon Web Service
 
-* Technical Challenges
-  * Adding hiking trails to Google Map API.
+**Technical Challenges**
+* Adding hiking trails to Google Map API.
 
 ## Group Members & Work Breakdown
 ------
