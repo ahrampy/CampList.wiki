@@ -26,16 +26,18 @@ BLMFriends is a MERN stack project and will provide:
 ## Technologies & Technical Challenges
 ------
 BLMFriends is a web application built with MERN stack (MongoDB, Express.js, React and Node.js).
-**Backend: Express.js and MongoDB** 
 
-**Frontend: React and Node.js**
+**Technologies:**
+* Backend: Express.js and MongoDB 
 
-**Google Map API**
+* Frontend: React and Node.js
 
-**Amazon Web Service**
+* Google Map API
 
-**Technical Challenges**
-* Adding hiking trails to Google Map API.
+* Amazon Web Service
+
+* Technical Challenges
+  * Adding hiking trails to Google Map API.
 
 ## Group Members & Work Breakdown
 ------
