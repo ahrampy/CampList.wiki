@@ -28,7 +28,7 @@ BLMFriends is a MERN stack project and will provide:
 BLMFriends is a web application built with MERN stack (MongoDB, Express.js, React and Node.js).
 **Backend: Express.js and MongoDB** 
 
-**Frontend: React and Node.js **
+**Frontend: React and Node.js**
 
 **Google Map API**
 
