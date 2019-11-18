@@ -23,6 +23,20 @@ BLMFriends is a MERN stack project and will provide:
 * Bookmarks: users can save campsites that they are interested in visiting
 * Live Location: users can view sites near them and see how far away they are
 
+## Technologies & Technical Challenges
+------
+BLMFriends is a web application built with MERN stack (MongoDB, Express.js, React and Node.js).
+**Backend: Express.js and MongoDB** 
+
+**Frontend: React and Node.js **
+
+**Google Map API**
+
+**Amazon Web Service**
+
+**Technical Challenges**
+* Adding hiking trails to Google Map API.
+
 ## Group Members & Work Breakdown
 ------
 BLMFriend was created by: [**Max Li**](https://github.com/Maxmusli), [**Adrian Rampy**](https://github.com/ahrampy), and [**Will Smith**](https://github.com/smithw94)
