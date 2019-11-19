@@ -13,7 +13,6 @@
         lat: String,
         lng: String,
         date: Date,
-        parking: Boolean,
         plat: String,
         plng: String,
         tlat: String,
@@ -24,6 +23,7 @@
           rating: String,
         },
         siteFeatures: {
+          parking: Boolean,
           fishing: Boolean,
           hiking: Boolean,
           firePit: Boolean,
