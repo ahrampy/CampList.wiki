@@ -7,6 +7,7 @@
     sites: {
       1: {
         id: 1,
+        author: Object
         name: String,
         description: String,
         lat: String,
